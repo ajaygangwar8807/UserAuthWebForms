@@ -1,0 +1,14 @@
+using System;
+
+public partial class Dashboard : System.Web.UI.Page
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (Session["User"] == null)
+        {
+            Response.Redirect("Login.aspx");
+        }
+
+        lblUser.Text = "Welcome " + Session["User"].ToString();
+    }
+}
