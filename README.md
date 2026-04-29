@@ -192,40 +192,6 @@ mongod
 
 ---
 
-## 🐞 Common Issues & Fixes
-
-### ❌ MongoDB Connection Error
-
-✔ Ensure MongoDB is running
-
-### ❌ Login Not Working
-
-✔ Check password hashing & verification
-
-### ❌ Session Not Working
-
-✔ Enable session in Web.config
-
----
-
-## 📸 Screenshots (Optional)
-
-*Add screenshots of Register, Login, and Dashboard pages here*
-
----
-
-## 🤝 Contributing
-
-Pull requests are welcome! For major changes, please open an issue first.
-
----
-
-## 📜 License
-
-This project is for educational purposes.
-
----
-
 ## 👨‍💻 Author
 
 **Ajay**
